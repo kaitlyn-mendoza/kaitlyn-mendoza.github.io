@@ -2053,49 +2053,55 @@
     let tableauLoaded = false;
 
 
-    // Open Dashboard Modal
-    function openModal(id) {
+   // Open Dashboard Modal
+function openModal(id) {
 
-      document.getElementById(id).classList.add('open');
+  document.getElementById(id).classList.add('open');
 
+  // Load Tableau only when first opened
+  if (id === 'tableauModal' && !tableauLoaded) {
 
-      // Load Tableau only when first opened
-      if (id === 'tableauModal' && !tableauLoaded) {
+    const divElement = document.getElementById(
+      'viz1797816640871'
+    );
 
-        const divElement = document.getElementById(
-          'viz1797724950557'
-        );
+    const vizElement = divElement.getElementsByTagName(
+      'object'
+    )[0];
 
-        const vizElement = divElement.getElementsByTagName(
-          'object'
-        )[0];
+    // Responsive Tableau sizing
+    vizElement.style.width = '100%';
 
+    if (divElement.offsetWidth > 800) {
 
-        // Adjust Tableau height for screen size
-        vizElement.style.width = '100%';
+      vizElement.style.height = '827px';
 
-        vizElement.style.height =
-          divElement.offsetWidth > 500
-            ? '827px'
-            : '1627px';
+    } else if (divElement.offsetWidth > 500) {
 
+      vizElement.style.height = '827px';
 
-        // Load Tableau JavaScript API
-        const scriptElement = document.createElement('script');
+    } else {
 
-        scriptElement.src =
-          'https://public.tableau.com/javascripts/api/viz_v1.js';
-
-        vizElement.parentNode.insertBefore(
-          scriptElement,
-          vizElement
-        );
-
-        tableauLoaded = true;
-
-      }
+      vizElement.style.height = '1727px';
 
     }
+
+    // Load Tableau JavaScript API
+    const scriptElement = document.createElement('script');
+
+    scriptElement.src =
+      'https://public.tableau.com/javascripts/api/viz_v1.js';
+
+    vizElement.parentNode.insertBefore(
+      scriptElement,
+      vizElement
+    );
+
+    tableauLoaded = true;
+
+  }
+
+
 
 
     // Close Dashboard Modal
