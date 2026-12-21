@@ -1798,137 +1798,131 @@
   </footer>
 
 
+<!-- ========================================
+     TABLEAU INTERACTIVE DASHBOARD MODAL
+======================================== -->
 
-  <!-- ========================================
-       7. TABLEAU INTERACTIVE DASHBOARD MODAL
-  ======================================== -->
+<div
+  id="tableauModal"
+  class="modal-backdrop"
+  onclick="closeOnBackdrop(event, 'tableauModal')"
+>
 
-  <div
-    id="tableauModal"
-    class="modal-backdrop"
-    onclick="closeOnBackdrop(event, 'tableauModal')"
-  >
+  <div class="modal-box">
 
-    <div class="modal-box">
+    <!-- Modal Header -->
+    <div class="modal-head">
 
-      <!-- Modal Heading -->
-      <div class="modal-head">
+      <h3>
+        Music Streaming | Listener Engagement Analysis
+      </h3>
 
-        <h3>
-          Music Streaming — Interactive Tableau Dashboard
-        </h3>
+      <button
+        type="button"
+        class="close-btn"
+        onclick="closeModal('tableauModal')"
+      >
+        Close &times;
+      </button>
 
-        <button
-          type="button"
-          class="close-btn"
-          onclick="closeModal('tableauModal')"
-        >
-          Close &times;
-        </button>
+    </div>
 
-      </div>
+    <!-- Updated Tableau Embed -->
+    <div
+      class="tableauPlaceholder"
+      id="viz1797816640871"
+      style="position: relative; width: 100%; overflow-x: auto;"
+    >
 
+      <noscript>
+        <a href="https://public.tableau.com/views/MusicStreamingAnalysis_KMendoza/Dashboard22">
 
-      <!-- Tableau Embed -->
-      <div
-        class="tableauPlaceholder"
-        id="viz1797724950557"
-        style="position: relative; width: 100%; overflow-x: auto;"
+          <img
+            alt="Music Streaming | Listener Engagement Analysis"
+            src="https://public.tableau.com/static/images/Mu/MusicStreamingAnalysis_KMendoza/Dashboard22/1_rss.png"
+            style="border: none;"
+          />
+
+        </a>
+      </noscript>
+
+      <object
+        class="tableauViz"
+        style="display: none;"
       >
 
-        <noscript>
+        <param
+          name="host_url"
+          value="https%3A%2F%2Fpublic.tableau.com%2F"
+        />
 
-          <a href="https://public.tableau.com/views/MusicStreamingAnalysis_KMendoza/Dashboard2">
+        <param
+          name="embed_code_version"
+          value="3"
+        />
 
-            <img
-              alt="Music Streaming: Listener Engagement Analysis"
-              src="https://public.tableau.com/static/images/Mu/MusicStreamingAnalysis_KMendoza/Dashboard2/1_rss.png"
-              style="border: none;"
-            />
+        <param
+          name="site_root"
+          value=""
+        />
 
-          </a>
+        <param
+          name="name"
+          value="MusicStreamingAnalysis_KMendoza/Dashboard22"
+        />
 
-        </noscript>
+        <param
+          name="tabs"
+          value="no"
+        />
 
+        <param
+          name="toolbar"
+          value="yes"
+        />
 
-        <object
-          class="tableauViz"
-          style="display: none;"
-        >
+        <param
+          name="static_image"
+          value="https://public.tableau.com/static/images/Mu/MusicStreamingAnalysis_KMendoza/Dashboard22/1.png"
+        />
 
-          <param
-            name="host_url"
-            value="https%3A%2F%2Fpublic.tableau.com%2F"
-          />
+        <param
+          name="animate_transition"
+          value="yes"
+        />
 
-          <param
-            name="embed_code_version"
-            value="3"
-          />
+        <param
+          name="display_static_image"
+          value="yes"
+        />
 
-          <param
-            name="site_root"
-            value=""
-          />
+        <param
+          name="display_spinner"
+          value="yes"
+        />
 
-          <param
-            name="name"
-            value="MusicStreamingAnalysis_KMendoza/Dashboard2"
-          />
+        <param
+          name="display_overlay"
+          value="yes"
+        />
 
-          <param
-            name="tabs"
-            value="no"
-          />
+        <param
+          name="display_count"
+          value="yes"
+        />
 
-          <param
-            name="toolbar"
-            value="yes"
-          />
+        <param
+          name="language"
+          value="en-US"
+        />
 
-          <param
-            name="static_image"
-            value="https://public.tableau.com/static/images/Mu/MusicStreamingAnalysis_KMendoza/Dashboard2/1.png"
-          />
-
-          <param
-            name="animate_transition"
-            value="yes"
-          />
-
-          <param
-            name="display_static_image"
-            value="yes"
-          />
-
-          <param
-            name="display_spinner"
-            value="yes"
-          />
-
-          <param
-            name="display_overlay"
-            value="yes"
-          />
-
-          <param
-            name="display_count"
-            value="yes"
-          />
-
-          <param
-            name="language"
-            value="en-US"
-          />
-
-        </object>
-
-      </div>
+      </object>
 
     </div>
 
   </div>
 
+</div>
 
 
   <!-- ========================================
